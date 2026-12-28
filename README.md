@@ -8,6 +8,8 @@ Christoph Molnar 著 · 2025 年英文第 3 版 · 非官方简体中文 AI 译�
 
 **[在线阅读 · 中英对照](https://arnoliudaxia.github.io/interpretable-ml-book-zh/)**　|　**[下载简体中文 PDF](https://arnoliudaxia.github.io/interpretable-ml-book-zh/IML-zh-CN.pdf)**
 
+[![《可解释机器学习》第 3 版简体中文译本首页，点击在线阅读](./assets/reader-preview.jpg)](https://arnoliudaxia.github.io/interpretable-ml-book-zh/)
+
 | 文件 | 说明 |
 | --- | --- |
 | [简体中文 PDF](./IML-zh-CN.pdf) | 304 页，含可点击目录和分级书签，适合阅读、打印。 |
